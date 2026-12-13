@@ -1,3 +1,3 @@
 TravVO in a Nutshell
 
-![Home Screen](./Project%20Screenshots/TravVO_Poster.png)
+![Home Screen](./Project%20Screenshots/TravVO_Poster.jpg)
